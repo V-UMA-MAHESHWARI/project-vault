@@ -50,5 +50,3 @@ Each folder contains an `overview.md` with:
 
 ## Contact
 [back to top](#project-vault)
-
-Reach out via [LinkedIn] or [your email] for collaboration or freelance work.
