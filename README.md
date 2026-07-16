@@ -23,7 +23,6 @@ This repo is a living record of the products, websites, and automation systems I
 | Project | Type | Stack |
 |---|---|---|
 | [MEGH Café](./megh-cafe/overview.md) | Cinematic restaurant site | Next.js 14, Framer Motion, GSAP |
-| [YOVA Studio](./yova-studio/overview.md) | Agency site + automation systems | Next.js, n8n, Make.com |
 | [Recruitment OS](./recruitment-os/overview.md) | 10-module automation system | n8n |
 
 ## Structure
