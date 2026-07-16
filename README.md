@@ -33,8 +33,6 @@ This repo is a living record of the products, websites, and automation systems I
 project-vault/
 ├── megh-cafe/
 │   └── overview.md
-├── yova-studio/
-│   └── overview.md
 ├── recruitment-os/
 │   └── architecture.md
 \```
